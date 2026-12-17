@@ -218,6 +218,40 @@ input:focus,textarea:focus{outline-color:#274e3d}
 @media(max-width:820px){.best{grid-template-columns:1fr}}
 .offer{text-align:center;padding:54px 18px 10px}
 .offer h2{font-family:Georgia,serif;font-size:clamp(28px,4.5vw,44px);font-weight:600}
+/* Mobile wali website: sab kuch screen ke andar, ek column */
+html,body{max-width:100%;overflow-x:hidden}
+img,video{max-width:100%}
+.hero>*,.best>*,.stats>*,.trust>*,.grid>*,.cats>*,.why>*,.fgrid>*{min-width:0}
+@media(max-width:820px){
+ .wrap{max-width:100%;padding-left:16px;padding-right:16px}
+ .topin{max-width:100%;flex-wrap:wrap;gap:10px}
+ .nav{display:none}
+ .hero{grid-template-columns:minmax(0,1fr);gap:24px;padding:36px 16px 22px;width:100%}
+ .hero h1{font-size:clamp(30px,9vw,44px);overflow-wrap:break-word}
+ .hero p{max-width:100%;overflow-wrap:break-word}
+ .heroBtns{flex-direction:column;align-items:stretch;width:100%}
+ .heroBtns .btn{width:100%;padding:14px 16px}
+ .heroVisual{min-height:230px;padding:24px 20px;width:100%}
+ .heroVisual .big{font-size:clamp(26px,8vw,36px);overflow-wrap:break-word}
+ .stats{grid-template-columns:1fr 1fr;width:100%;max-width:100%}
+ .trust{grid-template-columns:1fr 1fr;width:100%}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .cats{grid-template-columns:1fr 1fr}
+ .why{grid-template-columns:minmax(0,1fr)}
+ .best{grid-template-columns:minmax(0,1fr);padding:32px 20px}
+ .fgrid{grid-template-columns:1fr 1fr}
+ .mobilebar{grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+ .mobilebar .btn{min-width:0;padding:13px 6px;font-size:13.5px;white-space:normal}
+ .announce{font-size:11px;letter-spacing:.04em}
+ h2.sec{font-size:clamp(25px,7.5vw,36px);overflow-wrap:break-word}
+}
+@media(max-width:420px){
+ .trust{grid-template-columns:minmax(0,1fr)}
+ .cats{grid-template-columns:1fr 1fr}
+ .fgrid{grid-template-columns:minmax(0,1fr)}
+ .logo{font-size:20px}
+ .btn.small{padding:8px 14px}
+}
 </style>
 </head>
 <body>
