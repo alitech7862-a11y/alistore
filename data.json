@@ -1,0 +1,92 @@
+{
+  "settings": {
+    "studioName": "alistore.pk",
+    "whatsappNumber": "03106189755",
+    "heroKicker": "alistore.pk · Premium Store",
+    "heroTitle": "Acha Saman, Kam Price, Ghar Tak",
+    "heroSubtitle": "Jo item pasand aaye, color aur size chuno, Order Place Karo dabao. Bas naam aur number likho, kaam ho gaya!",
+    "typesHeading": "Sab Items",
+    "footerText": "Premium saman, kam price, Pakistan bhar mein delivery.",
+    "heroImageUrl": ""
+  },
+  "types": [
+    {
+      "id": 1,
+      "name": "Premium Wash & Wear Suit",
+      "priceText": "Rs. 3,499",
+      "includes": "Poora unstitched suit, 4.5 metre kapra\nGarmi sardi dono ke liye\nColor aur size chuno",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Cotton Suit — Summer Collection",
+      "priceText": "Rs. 2,999",
+      "includes": "Thanda cotton kapra\nRoz pehnne ke liye best\nPoora suit pack",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Boski Finish Suit",
+      "priceText": "Rs. 4,999",
+      "includes": "Naram aur chamakdar finish\nShaadi aur khaas din ke liye\nPremium packing",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "name": "Perfume — Oud Collection",
+      "priceText": "Rs. 1,999",
+      "includes": "Lambi khushboo, 50ml bottle\nRoz ke liye best\nGift packing available",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "name": "Perfume Tester Box",
+      "priceText": "Rs. 2,499",
+      "includes": "4 chhoti khushboo ek box mein\nPehle try karo phir bara lo\nGift ke liye best",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 6,
+      "name": "Running Shoes",
+      "priceText": "Rs. 3,999",
+      "includes": "Halke aur aram deh\nRoz ki walk aur khel ke liye\nSize Small se XL tak",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 7,
+      "name": "Classic Watch",
+      "priceText": "Rs. 4,499",
+      "includes": "Style wala design\nHar kapron ke saath suit kare\nGift box ke saath",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    },
+    {
+      "id": 8,
+      "name": "Kurta Pajama Set",
+      "priceText": "Rs. 2,799",
+      "includes": "Tayyar sila hua set\nNaram kapra, saaf silai\nColor aur size chuno",
+      "imageUrl": "",
+      "videoUrl": "",
+      "isActive": true
+    }
+  ],
+  "orders": [],
+  "admin": {
+    "salt": null,
+    "hash": null
+  },
+  "sessions": []
+}

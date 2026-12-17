@@ -1,0 +1,15 @@
+{
+  "name": "alistore",
+  "version": "1.0.0",
+  "description": "alistore.pk \u2014 online shop with server + admin panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
